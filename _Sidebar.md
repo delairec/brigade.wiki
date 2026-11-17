@@ -3,7 +3,7 @@
 **Getting started**
 
 - [Install](Install)
-- [Concepts](Concepts)
+- [Glossary](Glossary)
 
 **Configuring**
 
@@ -18,10 +18,11 @@
 - [Tasks](Tasks)
 - [Preflight](Preflight)
 - [Runs](Runs)
-- [Verification](Verification)
+- [Review](Review)
 - [Review answers](Review-answers)
 - [Rebase on the base](Rebase-on-the-base)
 - [Studies](Studies)
+- [Recipes](Recipes)
 
 **Observing**
 
