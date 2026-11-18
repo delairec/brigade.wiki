@@ -3,6 +3,7 @@
 **Getting started**
 
 - [Install](Install)
+- [Platforms](Platforms)
 - [Glossary](Glossary)
 
 **Configuring**
