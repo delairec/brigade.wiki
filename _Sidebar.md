@@ -32,6 +32,7 @@
 - [Trails](Trails)
 - [Dashboard](Dashboard)
 - [Project tree at a ref](Project-tree-at-a-ref)
+- [Proof of M6](Proof-of-M6)
 
 **Contributing**
 
